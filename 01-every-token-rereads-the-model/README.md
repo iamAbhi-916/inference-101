@@ -202,6 +202,8 @@ The most obvious lever is to make each number smaller. FP32 → FP16 halves the 
 
 > Hint: the problem was never precision.
 
+Read on: [Chapter 2 · Why BF16 beat FP16](../02-why-bf16-beat-fp16/)
+
 ---
 
 *Sources: NVIDIA H100 SXM datasheet (989 TFLOP/s dense BF16, 3.35 TB/s HBM3, 80 GB, 50 MB L2); Llama-3-8B config (8.03B params, 32 layers, 128,256-token vocab); DistServe (Zhong et al., OSDI 2024) for P/D disaggregation; framing after Faradawn Yang's "Roofline Analysis for GPU" lecture.*

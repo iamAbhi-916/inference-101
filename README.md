@@ -29,8 +29,8 @@ flowchart LR
     C11 -.-> C15
 
     %% Status: move a chapter id to the matching class line.
-    class C1 wip
-    class C2,C3,C4,C5,C6,C7,C8,C9,C10,C11,C12,C13,C14,C15 planned
+    class C1,C2 wip
+    class C3,C4,C5,C6,C7,C8,C9,C10,C11,C12,C13,C14,C15 planned
     class L1,L2,L3,L4,L5,L6,L7,L8 lever
     classDef done fill:#b2f2bb,stroke:#2f9e44,color:#1e1e1e
     classDef wip fill:#ffd8a8,stroke:#e8590c,color:#1e1e1e
@@ -38,7 +38,7 @@ flowchart LR
     classDef lever fill:#ffffff,stroke:#1e1e1e,color:#1e1e1e,stroke-dasharray:4 3
 ```
 
-Green = published · orange = in progress · grey = planned. Start with [Chapter 1](01-every-token-rereads-the-model/).
+Green = published · orange = in progress · grey = planned. Start with [Chapter 1](01-every-token-rereads-the-model/), then [Chapter 2](02-why-bf16-beat-fp16/).
 
 ## License
 
