@@ -1,5 +1,7 @@
 # Chapter 1 · Why your GPU is mostly waiting
 
+▶ **Watch the video:** [Give Me 17 Minutes, and LLM Inference Will Finally Click Forever](https://youtu.be/X-WnkWJU6bI) (Inference 101 on YouTube)
+
 ![Chapter 1 board: every token re-reads the whole model](board.png)
 
 [Open in Excalidraw](https://excalidraw.com/#url=https://raw.githubusercontent.com/iamAbhi-916/inference-101/master/01-every-token-rereads-the-model/board.excalidraw) to explore or edit your own copy of the board.

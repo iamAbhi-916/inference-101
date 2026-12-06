@@ -1,6 +1,8 @@
 # Inference 101
 
-LLM inference from first principles. Each chapter starts with a concrete problem, builds the intuition, and only then names the solution. Every chapter has one Excalidraw board and a short write-up.
+LLM inference from first principles. Each chapter starts with a concrete problem, builds the intuition, and only then names the solution. Every chapter has one Excalidraw board, a short write-up, and a video.
+
+▶ **Watch on YouTube:** the [Inference 101 playlist](https://www.youtube.com/playlist?list=PLeVEp3SE0kt0) on [@AbhiBreaksItDown](https://www.youtube.com/@AbhiBreaksItDown). New here? Start with [video 0: why AI inference is so hyped](https://youtu.be/LVuUfag5vdI).
 
 ## How to read
 
@@ -16,7 +18,7 @@ Chapter 1 is the root. Each later chapter hangs off one lever from its map (roun
 flowchart LR
     C1["1 · Every token re-reads<br/>the whole model"]
 
-    C1 --> L1(["Fewer bytes per weight"]) --> C2["2 · Number formats<br/>FP32 · FP16 · BF16"] --> C3["3 · Quantization<br/>INT8 · INT4"]
+    C1 --> L1(["Fewer bytes per weight"]) --> C2["2 · How LLMs store weights<br/>FP32 · FP16 · BF16"] --> C3["3 · Quantization<br/>INT8 · INT4"]
     C1 --> L2(["Don't redo past work"]) --> C4["4 · KV cache"] --> C5["5 · Prompt caching"]
     C1 --> L3(["More tokens per read"]) --> C6["6 · Batching"] --> C8["8 · Speculative decoding"]
     C1 --> L4(["What users feel"]) --> C7["7 · Latency vs throughput,<br/>streaming"] --> C15["15 · Prefill/decode<br/>disaggregation"]
@@ -29,8 +31,9 @@ flowchart LR
     C11 -.-> C15
 
     %% Status: move a chapter id to the matching class line.
-    class C1,C2 wip
-    class C3,C4,C5,C6,C7,C8,C9,C10,C11,C12,C13,C14,C15 planned
+    class C1,C2 done
+    class C3,C4 wip
+    class C5,C6,C7,C8,C9,C10,C11,C12,C13,C14,C15 planned
     class L1,L2,L3,L4,L5,L6,L7,L8 lever
     classDef done fill:#b2f2bb,stroke:#2f9e44,color:#1e1e1e
     classDef wip fill:#ffd8a8,stroke:#e8590c,color:#1e1e1e
@@ -38,7 +41,13 @@ flowchart LR
     classDef lever fill:#ffffff,stroke:#1e1e1e,color:#1e1e1e,stroke-dasharray:4 3
 ```
 
-Green = published · orange = in progress · grey = planned. Start with [Chapter 1](01-every-token-rereads-the-model/), then [Chapter 2](02-why-bf16-beat-fp16/).
+Green = done (notes + video) · orange = in progress · grey = planned.
+
+| # | Chapter | Notes | Video |
+|---|---|---|---|
+| 0 | Why AI inference is so hyped | intro | [Watch](https://youtu.be/LVuUfag5vdI) |
+| 1 | Every token re-reads the whole model | [Notes](01-every-token-rereads-the-model/) | [Watch](https://youtu.be/X-WnkWJU6bI) |
+| 2 | How LLMs store weights: why BF16 beat FP16 | [Notes](02-why-bf16-beat-fp16/) | [Watch](https://youtu.be/VXfOZigKB6Q) |
 
 ## License
 
