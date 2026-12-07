@@ -31,8 +31,8 @@ flowchart LR
     C11 -.-> C15
 
     %% Status: move a chapter id to the matching class line.
-    class C1,C2 done
-    class C3,C4 wip
+    class C1,C2,C3 done
+    class C4 wip
     class C5,C6,C7,C8,C9,C10,C11,C12,C13,C14,C15 planned
     class L1,L2,L3,L4,L5,L6,L7,L8 lever
     classDef done fill:#b2f2bb,stroke:#2f9e44,color:#1e1e1e
@@ -48,6 +48,7 @@ Green = done (notes + video) · orange = in progress · grey = planned.
 | 0 | Why AI inference is so hyped | intro | [Watch](https://youtu.be/LVuUfag5vdI) |
 | 1 | Every token re-reads the whole model | [Notes](01-every-token-rereads-the-model/) | [Watch](https://youtu.be/X-WnkWJU6bI) |
 | 2 | How LLMs store weights: why BF16 beat FP16 | [Notes](02-why-bf16-beat-fp16/) | [Watch](https://youtu.be/VXfOZigKB6Q) |
+| 3 | Quantization: how 16 values per weight can be enough | [Notes](03-quantization/) | [Watch](https://youtu.be/5U3BWiKSsa8) |
 
 ## License
 
