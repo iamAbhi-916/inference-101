@@ -2,7 +2,7 @@
 
 LLM inference from first principles. Each chapter starts with a concrete problem, builds the intuition, and only then names the solution. Every chapter has one Excalidraw board, a short write-up, and a video.
 
-▶ **Watch on YouTube:** the [Inference 101 playlist](https://www.youtube.com/playlist?list=PLeVEp3SE0kt0) on [@AbhiBreaksItDown](https://www.youtube.com/@AbhiBreaksItDown). New here? Start with [video 0: why AI inference is so hyped](https://youtu.be/LVuUfag5vdI).
+▶ **Watch on YouTube:** the [Inference 101 playlist](https://www.youtube.com/playlist?list=PLeVEp3SE0kt0) on [@AbhiBreaksItDown](https://www.youtube.com/@AbhiBreaksItDown). New here? Start with [Chapter 1: why your GPU is mostly waiting](https://youtu.be/X-WnkWJU6bI).
 
 ## How to read
 
@@ -45,7 +45,6 @@ Green = done (notes + video) · orange = in progress · grey = planned.
 
 | # | Chapter | Notes | Video |
 |---|---|---|---|
-| 0 | Why AI inference is so hyped | intro | [Watch](https://youtu.be/LVuUfag5vdI) |
 | 1 | Every token re-reads the whole model | [Notes](01-every-token-rereads-the-model/) | [Watch](https://youtu.be/X-WnkWJU6bI) |
 | 2 | How LLMs store weights: why BF16 beat FP16 | [Notes](02-why-bf16-beat-fp16/) | [Watch](https://youtu.be/VXfOZigKB6Q) |
 | 3 | Quantization: how 16 values per weight can be enough | [Notes](03-quantization/) | [Watch](https://youtu.be/5U3BWiKSsa8) |
